@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Downloads
+data/*
+*.parquet
+
+# Ref
+ref/
+.env
+
+# Logs
+wandb/
+*.log
+
+# Checkpoints
+*.pt
