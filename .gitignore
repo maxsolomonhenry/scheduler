@@ -34,3 +34,5 @@ wandb/
 
 poster/*
 ext/
+android/build/
+android/*.keystore
